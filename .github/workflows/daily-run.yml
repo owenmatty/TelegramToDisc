@@ -1,9 +1,7 @@
 name: Telegram to Discord Bot
 
 on:
-  workflow_dispatch:
-  schedule:
-    - cron: "23 9-21 * * *"  # Every hour between 9:00 and 21:00 UTC
+  workflow_dispatch:  # triggered on a schedule by cron-job.org (GitHub's own cron was unreliable)
 
 
 permissions:
